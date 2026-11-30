@@ -15,6 +15,8 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const candidates = [
   process.argv[2],
+  "/cursor/stores/bot/siteworks/portfolio-images.tar.gz",
+  "/home/ubuntu/.cursor/projects/agent-repos-tmp-583ce971f711ca44/uploads/portfolio-images.tar_f520.gz",
   "/agent/uploads/portfolio-images.tar_b9f9.gz",
   "/agent/uploads/portfolio-images.tar.gz",
   path.join(root, "portfolio-images.tar.gz"),

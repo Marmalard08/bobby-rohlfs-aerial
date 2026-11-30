@@ -3,74 +3,74 @@
     {
       "slug": "downtown-dusk-courthouse-river",
       "category": "property",
-      "alt": "Aerial view at dusk of a downtown river, courthouse, and street lights.",
+      "alt": "Aerial view at dusk of a downtown along a river, with a lit stone courthouse and clock dome, storefronts and streetlights, a parking lot, and a grassy bank in the foreground under a gray sky.",
       "hero": true,
       "primary": true
     },
     {
       "slug": "suburban-yellow-house-striped-lawn",
       "category": "property",
-      "alt": "Aerial view of a yellow suburban house and a striped lawn.",
+      "alt": "High aerial of a yellow two-story house with a brown roof, rear patio and table, mowed stripe pattern in the lawn, and neighboring houses along a curved suburban street.",
       "hero": false
     },
     {
       "slug": "half-timber-house-front-lawn",
       "category": "property",
-      "alt": "Aerial view of a half-timber house and its front lawn.",
+      "alt": "Oblique aerial of a white half-timber house with a gray shingle roof, brick porch with hanging flower baskets and patio chairs, rounded shrubs, and a mowed front lawn.",
       "hero": false
     },
     {
       "slug": "farmstead-red-barn-pond-fields",
       "category": "property",
-      "alt": "Aerial view of a red barn, a pond, and surrounding fields.",
+      "alt": "High aerial of a farmstead surrounded by green crop fields, with a red barn and side patio, a pond at the edge of the lot, a house set among trees, a gravel drive, and several parked vehicles.",
       "hero": true
     },
     {
       "slug": "farm-pond-fountain-red-barn",
       "category": "property",
-      "alt": "Aerial view of a farm pond with a fountain and a red barn.",
+      "alt": "Aerial of a green farm pond with a small fountain and rock edge, a red barn and house beyond the trees, a white RV parked under trees to the left, and crop fields stretching to the horizon.",
       "hero": false
     },
     {
       "slug": "white-farmhouse-red-barn-fields",
       "category": "property",
-      "alt": "Aerial view of a white farmhouse and a red barn in open fields.",
+      "alt": "Overhead aerial of a white two-story farmhouse and a red barn with a white roof, set on a rectangular mowed yard in the middle of green fields, with a gravel drive and a dark pickup near the barn.",
       "hero": false
     },
     {
       "slug": "midrise-construction-courtyard-framing",
       "category": "construction",
-      "alt": "Aerial view into the courtyard of a mid-rise building in wood framing.",
+      "alt": "Aerial of a U-shaped mid-rise under construction, with green wall sheathing, open wood roof framing, a muddy courtyard of lumber and a telescopic lift, and adjacent commercial buildings and parking.",
       "hero": false
     },
     {
       "slug": "midrise-construction-overhead-framing",
       "category": "construction",
-      "alt": "Overhead aerial of wood framing on a mid-rise construction site.",
+      "alt": "Straight-down aerial of the same mid-rise, showing open wood floor and roof framing, green sheathing along the outer walls, a muddy inner courtyard with stacked materials, and vehicles at the curb.",
       "hero": false
     },
     {
       "slug": "midrise-construction-roof-deck-framing",
       "category": "construction",
-      "alt": "Aerial view along the roof deck of a long building in wood framing.",
+      "alt": "Oblique aerial of a lower wing of the mid-rise, with a plywood roof deck around a masonry stair or elevator tower, open wall framing, green sheathing, and patches of snow on the ground.",
       "hero": false
     },
     {
       "slug": "midrise-construction-green-sheathing-facade",
       "category": "construction",
-      "alt": "Aerial view of a mid-rise facade with green sheathing and wood framing.",
+      "alt": "Three-quarter aerial of the mid-rise's long green-sheathed facade and open roof framing, with white wrap at the base, a black site fence, and commercial buildings and parking lots in the background.",
       "hero": false
     },
     {
       "slug": "midrise-construction-two-wings-street",
       "category": "construction",
-      "alt": "Aerial view of a two-wing building under construction beside a street.",
+      "alt": "Aerial looking at the lower wing of the mid-rise from the street, with open roof framing and green sheathing, a taller framed wing behind it, a parking lot with a few vehicles in the foreground, and office buildings beyond.",
       "hero": false
     },
     {
       "slug": "midrise-construction-site-wide-context",
       "category": "construction",
-      "alt": "Wide aerial of a mid-rise construction site and the surrounding area.",
+      "alt": "Wide aerial of the mid-rise construction site in a commercial area, showing both wings, surrounding roads, a pond, parking lots, and warehouses in the distance under a pale sky.",
       "hero": false
     }
   ]
