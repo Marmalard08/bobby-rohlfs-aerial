@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>__TITLE__</title>
+    <meta name="description" content="__DESCRIPTION__" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="__URL__" />
+    __SEARCH_CONSOLE__
+    <meta name="theme-color" content="#090b10" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="__NAME__" />
+    <meta property="og:title" content="__TITLE__" />
+    <meta property="og:description" content="__DESCRIPTION__" />
+    <meta property="og:url" content="__URL__" />
+    <meta property="og:image" content="__OG_IMAGE__" />
+    <meta property="og:image:alt" content="__OG_ALT__" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="__TITLE__" />
+    <meta name="twitter:description" content="__DESCRIPTION__" />
+    <meta name="twitter:image" content="__OG_IMAGE__" />
+    <meta name="twitter:image:alt" content="__OG_ALT__" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/styles.css" />
+    __PRELOAD__
+    <script type="application/ld+json">__JSON_LD__</script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="bar">
+        <a class="brand" href="#top">__NAME__</a>
+        <nav aria-label="On this page">
+          <a href="#work">Work</a>
+          <a href="#services">Services</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" id="top">
+        <div class="hero-media">__HERO__</div>
+        <div class="hero-copy">
+          <p class="eyebrow">__LOCALITY__, Ohio</p>
+          <h1>__NAME__</h1>
+          <p class="lede">__TAGLINE__</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="tel:__PHONE_TEL__">Call __PHONE__</a>
+            <a class="btn btn-ghost" href="mailto:__EMAIL__">Email</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="wrap">
+          <h2>Services</h2>
+          <hr class="rule" aria-hidden="true" />
+          <div class="cards">
+            <article class="card">
+              <h3>Property listings</h3>
+              <p>Aerial photo and video for real estate and property listings.</p>
+              <a class="quote" href="#contact">Contact for a quote</a>
+            </article>
+            <article class="card">
+              <h3>Construction progress</h3>
+              <p>Aerial photo and video of construction progress.</p>
+              <a class="quote" href="#contact">Contact for a quote</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-work" id="work">
+        <div class="wrap">
+          <div class="work-head">
+            <div>
+              <h2>Work</h2>
+              <hr class="rule" aria-hidden="true" />
+              <p class="section-lead">Property and construction, photographed from the air.</p>
+            </div>
+            <div class="filters" role="group" aria-label="Filter photographs">
+              <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter" data-filter="property" aria-pressed="false">Property</button>
+              <button type="button" class="filter" data-filter="construction" aria-pressed="false">Construction</button>
+            </div>
+          </div>
+          <div class="grid" id="grid">
+            __PORTFOLIO__
+          </div>
+          <p class="empty" id="empty" hidden>No photographs in this group.</p>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap about-grid">
+          <div>
+            <h2>About</h2>
+            <hr class="rule" aria-hidden="true" />
+            <p>__OWNER__ is an FAA Part 107 certified remote pilot based in __LOCALITY__, Ohio. He also holds a commercial pilot certificate with an instrument rating.</p>
+            <p>__AREA__</p>
+          </div>
+          <dl class="facts">
+            <div>
+              <dt>Remote pilot</dt>
+              <dd>FAA Part 107</dd>
+            </div>
+            <div>
+              <dt>Also holds</dt>
+              <dd>Commercial pilot certificate with instrument rating</dd>
+            </div>
+            <div>
+              <dt>Aircraft</dt>
+              <dd>__AIRCRAFT__</dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>__LOCALITY__, Ohio</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap">
+          <h2>Contact</h2>
+          <hr class="rule" aria-hidden="true" />
+          <p class="section-lead">Call or email __OWNER__.</p>
+          <div class="contact-grid">
+            <div class="contact-direct">
+              <a class="contact-link" href="tel:__PHONE_TEL__">
+                <span>Phone</span>
+                <strong>__PHONE__</strong>
+              </a>
+              <a class="contact-link" href="mailto:__EMAIL__">
+                <span>Email</span>
+                <strong>__EMAIL__</strong>
+              </a>
+            </div>
+            <form id="quote-form" data-email="__EMAIL__">
+              <label>
+                Name
+                <input name="name" type="text" autocomplete="name" required />
+              </label>
+              <label>
+                Email
+                <input name="email" type="email" autocomplete="email" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" required></textarea>
+              </label>
+              <button class="btn btn-solid" type="submit">Write email</button>
+              <p class="form-note">This opens your email app with the message addressed to __OWNER__. The site does not store it.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <p>__NAME__</p>
+        <p>__LOCALITY__, Ohio · FAA Part 107</p>
+      </div>
+    </footer>
+
+    <dialog id="lightbox" aria-label="Photograph">
+      <div class="lb">
+        <div class="lb-bar">
+          <p class="lb-count" id="lb-count"></p>
+          <button class="lb-close" type="button">Close photograph</button>
+        </div>
+        <img class="lb-img" id="lb-img" alt="" width="1600" height="1067" hidden />
+        <p class="lb-caption" id="lb-caption" aria-live="polite"></p>
+        <div class="lb-nav">
+          <button type="button" data-dir="-1">Previous photograph</button>
+          <button type="button" data-dir="1">Next photograph</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

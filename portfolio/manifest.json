@@ -1,0 +1,77 @@
+{
+  "images": [
+    {
+      "slug": "downtown-dusk-courthouse-river",
+      "category": "property",
+      "alt": "Aerial view at dusk of a downtown river, courthouse, and street lights.",
+      "hero": true,
+      "primary": true
+    },
+    {
+      "slug": "suburban-yellow-house-striped-lawn",
+      "category": "property",
+      "alt": "Aerial view of a yellow suburban house and a striped lawn.",
+      "hero": false
+    },
+    {
+      "slug": "half-timber-house-front-lawn",
+      "category": "property",
+      "alt": "Aerial view of a half-timber house and its front lawn.",
+      "hero": false
+    },
+    {
+      "slug": "farmstead-red-barn-pond-fields",
+      "category": "property",
+      "alt": "Aerial view of a red barn, a pond, and surrounding fields.",
+      "hero": true
+    },
+    {
+      "slug": "farm-pond-fountain-red-barn",
+      "category": "property",
+      "alt": "Aerial view of a farm pond with a fountain and a red barn.",
+      "hero": false
+    },
+    {
+      "slug": "white-farmhouse-red-barn-fields",
+      "category": "property",
+      "alt": "Aerial view of a white farmhouse and a red barn in open fields.",
+      "hero": false
+    },
+    {
+      "slug": "midrise-construction-courtyard-framing",
+      "category": "construction",
+      "alt": "Aerial view into the courtyard of a mid-rise building in wood framing.",
+      "hero": false
+    },
+    {
+      "slug": "midrise-construction-overhead-framing",
+      "category": "construction",
+      "alt": "Overhead aerial of wood framing on a mid-rise construction site.",
+      "hero": false
+    },
+    {
+      "slug": "midrise-construction-roof-deck-framing",
+      "category": "construction",
+      "alt": "Aerial view along the roof deck of a long building in wood framing.",
+      "hero": false
+    },
+    {
+      "slug": "midrise-construction-green-sheathing-facade",
+      "category": "construction",
+      "alt": "Aerial view of a mid-rise facade with green sheathing and wood framing.",
+      "hero": false
+    },
+    {
+      "slug": "midrise-construction-two-wings-street",
+      "category": "construction",
+      "alt": "Aerial view of a two-wing building under construction beside a street.",
+      "hero": false
+    },
+    {
+      "slug": "midrise-construction-site-wide-context",
+      "category": "construction",
+      "alt": "Wide aerial of a mid-rise construction site and the surrounding area.",
+      "hero": false
+    }
+  ]
+}
