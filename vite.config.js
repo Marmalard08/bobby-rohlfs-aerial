@@ -5,6 +5,11 @@ import { fileURLToPath } from "node:url";
 import { site, pageTitle, pageDescription } from "./site.config.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
+const pagesBase = "/bobby-rohlfs-aerial/";
+
+function publicUrl(relativePath) {
+  return `${pagesBase}${String(relativePath).replace(/^\.?\//, "")}`;
+}
 const manifestPath = path.join(root, "portfolio", "manifest.json");
 const photosDir = path.join(root, "public", "photos");
 
@@ -77,8 +82,8 @@ function loadImages() {
 
 function pictureHtml(image, { sizes, eager }) {
   const alt = escapeHtml(image.alt);
-  const srcset = `./${image.webp800} 800w, ./${image.webp1600} 1600w`;
-  const fallback = image.jpg ? `./${image.jpg}` : `./${image.webp800}`;
+  const srcset = `${publicUrl(image.webp800)} 800w, ${publicUrl(image.webp1600)} 1600w`;
+  const fallback = publicUrl(image.jpg || image.webp800);
   const loading = eager ? "" : ' loading="lazy"';
   const priority = eager ? ' fetchpriority="high"' : "";
   const webp = `<source type="image/webp" srcset="${srcset}" sizes="${sizes}">`;
@@ -89,7 +94,7 @@ function renderPortfolio(images) {
   return images
     .map((image, index) => {
       const label = image.category === "construction" ? "Construction" : "Property";
-      return `<button class="tile" type="button" data-index="${index}" data-category="${escapeHtml(image.category)}" data-alt="${escapeHtml(image.alt)}" data-full="./${image.webp1600}"${image.jpg ? ` data-fallback="./${image.jpg}"` : ""}>
+      return `<button class="tile" type="button" data-index="${index}" data-category="${escapeHtml(image.category)}" data-alt="${escapeHtml(image.alt)}" data-full="${publicUrl(image.webp1600)}"${image.jpg ? ` data-fallback="${publicUrl(image.jpg)}"` : ""}>
         ${pictureHtml(image, { sizes: "(min-width: 980px) 33vw, (min-width: 640px) 50vw, 100vw", eager: false })}
         <span class="tile-label">${label}</span>
         <span class="tile-fallback">${escapeHtml(image.alt)}</span>
@@ -174,7 +179,7 @@ function sitePlugin() {
           ? `<meta name="google-site-verification" content="${escapeHtml(verification)}" />`
           : "";
         const preload = hero?.hasWebp
-          ? `<link rel="preload" as="image" href="./${hero.webp1600}" imagesrcset="./${hero.webp800} 800w, ./${hero.webp1600} 1600w" imagesizes="100vw" type="image/webp" fetchpriority="high">`
+          ? `<link rel="preload" as="image" href="${publicUrl(hero.webp1600)}" imagesrcset="${publicUrl(hero.webp800)} 800w, ${publicUrl(hero.webp1600)} 1600w" imagesizes="100vw" type="image/webp" fetchpriority="high">`
           : "";
         const missing = images.filter((image) => !image.hasWebp).length;
         if (missing) {
@@ -206,7 +211,7 @@ function sitePlugin() {
 }
 
 export default defineConfig({
-  base: "./",
+  base: pagesBase,
   plugins: [sitePlugin()],
   server: { host: "0.0.0.0", port: 4327, strictPort: true, allowedHosts: true },
   preview: { host: "0.0.0.0", port: 4327, strictPort: true, allowedHosts: true },

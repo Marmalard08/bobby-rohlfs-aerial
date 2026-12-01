@@ -14,9 +14,8 @@ export const site = {
   /**
    * Public site URL, no trailing slash.
    * Used for canonical, Open Graph, sitemap, and JSON-LD.
-   * Replace this when the site moves to a lasting host.
    */
-  url: "https://72de722538b70c.app.lhr.life",
+  url: "https://marmalard08.github.io/bobby-rohlfs-aerial",
   /**
    * Google Search Console HTML-tag verification.
    * Leave this empty until Search Console gives you a code.

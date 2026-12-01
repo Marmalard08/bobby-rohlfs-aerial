@@ -33,7 +33,7 @@ The static site is written to `docs/`. GitHub Pages can publish that folder from
 
 `robots.txt` allows all crawlers. `sitemap.xml`, the canonical link, Open Graph tags, and the LocalBusiness JSON-LD all use `url` from `site.config.mjs`. Set that to the live address before you build, with no trailing slash. The page sends `index, follow`. It does not send `noindex`.
 
-GitHub Pages on the connected account `Marmalard08` could not be created from this environment: the GitHub connection can read the account but cannot create a repository, and the GitHub CLI is not logged in. An anonymous Netlify deploy is password-protected and sends `noindex`. The current `url` is a temporary public address for this machine. When you have a lasting host, change `url` and run `npm run build` again. Publish the `docs/` folder. For GitHub Pages, use the `main` branch and the `/docs` folder.
+The public site is `https://marmalard08.github.io/bobby-rohlfs-aerial`. Publish the `docs/` folder from `main` on GitHub Pages. Asset URLs are rooted at `/bobby-rohlfs-aerial/`.
 
 ## Google Search Console
 
